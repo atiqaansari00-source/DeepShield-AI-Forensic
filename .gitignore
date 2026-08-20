@@ -1,0 +1,41 @@
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# AI / ML large files
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Datasets
+dataset/
+balanced_dataset/
+final_dataset/
+image_test/
+
+# Local test files
+test.jpg
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

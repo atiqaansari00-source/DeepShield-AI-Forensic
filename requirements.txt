@@ -1,0 +1,9 @@
+Flask
+Flask-Cors
+torch
+torchvision
+numpy
+requests
+opencv-python
+Pillow
+timm
